@@ -1,0 +1,8 @@
+{
+  "name": "Instant Site Architect",
+  "description": "Generate full-featured, visually stunning landing pages in seconds using AI. Describe your vision, and watch as layout, copy, and images are crafted instantly.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
